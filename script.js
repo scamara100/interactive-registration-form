@@ -11,13 +11,7 @@ const confirmPasswordError = document.getElementById("confirmPasswordError")
 
 let userData;
 
-window.addEventListener("DOMContentLoaded", () => {
-    const formData = {
-        username: username.value.trim(),
-        email: email.value,
-        password: password.value,
-        confirmPassword: confirmPassword.value
-    }
+window.addEventListener("load", () => {
 
     const savedData = localStorage.getItem(userData)
 
